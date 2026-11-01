@@ -2,7 +2,7 @@
 
 *One row per bill/resolution (latest version). Zoning = amends Chapter 155; W&S = water & sewer plan amendment. Open the file only if you need the text.*
 
-## Bills (12)
+## Bills (13)
 
 | No. | Title | Status | Enacted | Effective | Zoning | W&S |
 |---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | 2026-05-FY27-Budget-and-Appropriation-Ordinance-PDF | 2026-05-FY27-Budget-and-Appropriation-Ordinance-PDF | posted |  |  |  |  |
 | April-13-2026---Draft-FY27-Budget-Bill-PDF | April-13-2026---Draft-FY27-Budget-Bill-PDF | posted |  |  |  |  |
 | Bill-No-2023-3-Firefighter-Tax-Credit-PDF | No-2023-3-Firefighter-Tax-Credit-PDF | posted |  |  |  |  |
+| Bill-No-2026-12-Accessory-Dwelling-Units | No-2026-12-Accessory-Dwelling-Units | posted |  |  | ✓ |  |
 | Legislative-Bill-No-2026-5-FY27-Annual-Budget-and-Appropriation-Ordinance-PDF | Legislative-Bill-No-2026-5-FY27-Annual-Budget-and-Appropriation-Ordinance-PDF | posted |  |  |  |  |
 | Legislative-Bill-No-2026-5-FY27-Annual-Budget-and-Appropriation-Ordinance | Legislative-Bill-No-2026-5-FY27-Annual-Budget-and-Appropriation-Ordinance | posted |  |  |  |  |
 | May-14-2026---Proposed-Bill-No-2026-5-Annual-Budget-and-Appropriation-Ordinance-PDF | May-14-2026---Proposed-Bill-No-2026-5-Annual-Budget-and-Appropriation-Ordinance-PDF | posted |  |  |  |  |

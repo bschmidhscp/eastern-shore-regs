@@ -2,6 +2,10 @@
 
 *Generated on each sync. Shows which regulation text changed and the exact wording differences (`-` removed, `+` added). Narrative context is in the Project Log.*
 
+## 2026-11-01 — Monthly refresh 2026-11-01
+
+- New text files: 57
+
 ## 2026-10-29 — Remove 590 duplicate meeting files from the AgendaCenter bug
 
 

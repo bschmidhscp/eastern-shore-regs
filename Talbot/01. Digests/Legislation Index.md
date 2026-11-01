@@ -7,7 +7,7 @@
 | No. | Title | Status | Enacted | Effective | Zoning | W&S |
 |---|---|---|---|---|---|---|
 | 1655 | Bill to Amend Chapter 24 - Talbot Co. Code (Boards | posted |  |  |  |  |
-| 1654 | Bill to Amend Ch. 182 LOSAP) - Sept. 2026 | posted |  |  |  |  |
+| 1654 | Bill to Amend Ch. 182 - LOSAP | enacted | October 27,2026 |  |  |  |
 | 1653 | Bill to Amend Ch. 190 - STR Notice of Public Hearings) - Sept. 2026 | posted |  |  | ✓ |  |
 | 1652 | Bill to Amend Ch. 131 Talbot Co. Code - Road Naming and Property Numbering | enacted | August 25, 2026 | October 24, 2026 |  |  |
 | 1651 | Bill to Amend Ch. 190 Talbot Co. Code - Surety Waivers | enacted | August 11, 2026 | October 10, 2026 | ✓ |  |
@@ -99,10 +99,10 @@
 | No. | Title | Status | Enacted | Effective | Zoning | W&S |
 |---|---|---|---|---|---|---|
 | 1524 | Amendment 2 to Bill No. 1524 | posted |  |  |  |  |
-| 401 | Conveyance of Prop. to TOE - Poplar Hill Farm | posted |  |  |  |  |
-| 400 | Conveyance of Property to TOE and SHS | posted |  |  |  |  |
-| 399 | Conveyance of Prop. to State of MD | posted |  |  |  |  |
-| 398 | CWSP Amendment - Goose Neck Rd.) - Sept. 2026 | posted |  |  |  | ✓ |
+| 401 | Conveyance of Portion of Poplar Hill Farm to TOE | enacted |  |  |  |  |
+| 400 | Conveyance of Parcel of Land to TOE and SHS | enacted | October 27, 2026 |  |  |  |
+| 399 | Conveyance of Portion of Property to State of MD | enacted | October 27, 2026 |  |  |  |
+| 398 | CWSP Amendment - Sept. 2026 - Goose Neck Rd. | enacted | October 27, 2026 |  |  | ✓ |
 | 397 | CWSP Amendment 5586 Leeward Lane, Tilghman) Sept. 2026 | enacted | October 13,2026 |  |  | ✓ |
 | 396 | CWSP Amendment 27414 Ferry Bridge Rd, Easton) Sept. 2026 | enacted | October 13,2026 |  |  | ✓ |
 | 395 | Temp. Moratorium on Appl., etc. - Data Centers | enacted | September 8,2026 |  |  |  |
