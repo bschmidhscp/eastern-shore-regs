@@ -33,7 +33,7 @@
 | EMERGENCY BILL 25-06 | EMERGENCY BILL 25-06 | posted |  |  |  |  |
 | Maryland Coastal Bays update 2025 no video | Maryland Coastal Bays update 2025 no video | posted |  |  |  |  |
 
-## Resolutions (37)
+## Resolutions (44)
 
 | No. | Title | Status | Enacted | Effective | Zoning | W&S |
 |---|---|---|---|---|---|---|
@@ -71,6 +71,13 @@
 | Resolution 26-21 Budget Amendment FY27 Riddle Farm | Budget Amendment FY27 Riddle Farm | posted |  |  |  |  |
 | Resolution 26-22 Amending Worcester County Parks Regulations | Amending Worcester County Parks Regulations | posted |  |  |  |  |
 | Resolution 26-23 Amending Policy on Reserve Fund | Amending Policy on Reserve Fund | posted |  |  |  |  |
+| Resolution 26-25 Comprehensive Plan | Comprehensive Plan | posted |  |  |  |  |
+| Resolution 26-26 Non-Disclosure Agreement Policy | Non-Disclosure Agreement Policy | posted |  |  |  |  |
+| Resolution 26-27 WWW Budget Amendment Ocean Pines Belt Filter Press | WWW Budget Amendment Ocean Pines Belt Filter Press | posted |  |  |  |  |
+| Resolution 26-28 WWW Budget Amendment AMI Meter Project | WWW Budget Amendment AMI Meter Project | posted |  |  |  |  |
+| Resolution 26-29 WWW Budget Amendment Assateague Pointe and Landings Wastewater Conveyance Evaluation | WWW Budget Amendment Assateague Pointe and Landings Wastewater Conveyance Evaluation | posted |  |  |  | ✓ |
+| Resolution 26-30 Private Lanes | Private Lanes | posted |  |  |  |  |
+| Resolution 26-31 WWW Budget Amendment | WWW Budget Amendment | posted |  |  |  |  |
 | Resolution-24-01 |  | posted |  |  |  |  |
 | WorcesterGreenwaysMP_2025.03.26_Final With Resolution | WorcesterGreenwaysMP_2025.03.26_Final With Resolution | posted |  |  |  |  |
 | police accountability.full packet | police accountability.full packet | posted |  |  |  |  |

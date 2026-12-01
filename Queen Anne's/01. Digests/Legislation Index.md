@@ -149,7 +149,7 @@
 | Ordinance-24-15-Ethics-Amendment | Ordinance-24-15-Ethics-Amendment | posted |  |  |  |  |
 | Ordinance-24-16-Community-Reinvestment-and-Repair-Commission | Ordinance-24-16-Community-Reinvestment-and-Repair-Commission | posted |  |  |  |  |
 
-## Resolutions (56)
+## Resolutions (57)
 
 | No. | Title | Status | Enacted | Effective | Zoning | W&S |
 |---|---|---|---|---|---|---|
@@ -208,4 +208,5 @@
 | Resolution-26-11 |  | posted |  |  |  |  |
 | Resolution-26-12 |  | posted |  |  |  |  |
 | Resolution-26-13 |  | posted |  |  |  |  |
+| Resolution-26-16-BOE-Compensation | BOE-Compensation | posted |  |  |  |  |
 | Resolution-No-26-15 | No-26-15 | posted |  |  |  |  |

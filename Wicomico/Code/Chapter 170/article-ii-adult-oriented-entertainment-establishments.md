@@ -6,7 +6,7 @@ article: "Article II. Adult-Oriented Entertainment Establishments"
 section: "article-ii-adult-oriented-entertainment-establishments"
 title: "Article II. Adult-Oriented Entertainment Establishments"
 url: "https://ecode360.com/10171405"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

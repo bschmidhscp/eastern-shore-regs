@@ -6,7 +6,7 @@ article: "Article VIII. Illicit Discharges"
 section: "article-viii-illicit-discharges"
 title: "Article VIII. Illicit Discharges"
 url: "https://ecode360.com/39771356"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

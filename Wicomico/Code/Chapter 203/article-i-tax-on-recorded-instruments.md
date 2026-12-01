@@ -6,7 +6,7 @@ article: "Article I. Tax on Recorded Instruments"
 section: "article-i-tax-on-recorded-instruments"
 title: "Article I. Tax on Recorded Instruments"
 url: "https://ecode360.com/10172661"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

@@ -6,7 +6,7 @@ article: "Article I. Drug Paraphernalia"
 section: "article-i-drug-paraphernalia"
 title: "Article I. Drug Paraphernalia"
 url: "https://ecode360.com/10170149"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

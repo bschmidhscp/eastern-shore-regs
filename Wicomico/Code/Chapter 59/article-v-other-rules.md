@@ -6,7 +6,7 @@ article: "Article V. Other Rules"
 section: "article-v-other-rules"
 title: "Article V. Other Rules"
 url: "https://ecode360.com/39800464"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

@@ -6,7 +6,7 @@ article: "Article II. Grant Funds"
 section: "article-ii-grant-funds"
 title: "Article II. Grant Funds"
 url: "https://ecode360.com/28564988"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

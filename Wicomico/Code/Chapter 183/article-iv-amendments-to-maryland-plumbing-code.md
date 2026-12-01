@@ -6,7 +6,7 @@ article: "Article IV. Amendments to Maryland Plumbing Code"
 section: "article-iv-amendments-to-maryland-plumbing-code"
 title: "Article IV. Amendments to Maryland Plumbing Code"
 url: "https://ecode360.com/10171754"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

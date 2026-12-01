@@ -124,6 +124,12 @@ was decided, what was learned, and what's next. Background and layout are in **S
 
 ## Log
 
+### 2026-11-02 — Monthly refresh (cloud run)
+- **Pipeline:** 277,171 parcels → 11,989 staff-approvable candidates → 1,100 profitable if approved → **341 Diligence · 83 Pursue**.
+- Changed since the last publish: **0 new Pursue · 1 dropped · 0 newly listed · 0 price cuts · 0 newly flagged**
+- Board: https://deals.highsidecapitalpartners.com · details: `Screener/00. Summary.md`, `Screener/11. What Changed.md` · run log: https://github.com/bschmidhscp/eastern-shore-screener/actions/runs/41438477123
+- RentCast requests this month: {'2026-10': 23}
+
 ### 2026-10-29 — Duplicate meeting files removed (Brian + Claude)
 - On Brian's OK, removed the **590 duplicate meetings** left by the AgendaCenter bug (2026-10-27 entry):
   - Caroline 185, Dorchester 71, Queen Anne's 157, Wicomico 177.

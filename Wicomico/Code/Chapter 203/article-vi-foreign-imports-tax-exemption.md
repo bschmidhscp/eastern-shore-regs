@@ -6,7 +6,7 @@ article: "Article VI. Foreign Imports Tax Exemption"
 section: "article-vi-foreign-imports-tax-exemption"
 title: "Article VI. Foreign Imports Tax Exemption"
 url: "https://ecode360.com/10172689"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

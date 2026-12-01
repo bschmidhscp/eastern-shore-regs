@@ -6,7 +6,7 @@ article: "Article III. State Animal Care and Cruelty Law"
 section: "article-iii-state-animal-care-and-cruelty-law"
 title: "Article III. State Animal Care and Cruelty Law"
 url: "https://ecode360.com/10170074"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

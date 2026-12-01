@@ -94,7 +94,7 @@
 | Amended Admin. Resolution - Seniors Task Force - As Enacted | Amended Admin. Resolution - Seniors Task Force | enacted |  |  |  |  |
 | comar091251 | comar091251 | posted |  |  |  |  |
 
-## Resolutions (131)
+## Resolutions (132)
 
 | No. | Title | Status | Enacted | Effective | Zoning | W&S |
 |---|---|---|---|---|---|---|
@@ -209,6 +209,7 @@
 | 104 | CWSP Amendment - Ext. of Easton Sewer Serv Area to Parts of Talbot Co. | enacted | August 26, 2003 |  |  | ✓ |
 | 101 | CWSP Amendment - Ext. of Easton Util. Water and Sewer Serv. Area | enacted | July 23, 2002 |  |  | ✓ |
 | 100 | Res. to Adopt the 2002 Report of the Review | enacted | October 22, 2002 |  |  |  |
+| Admin Resolution - Social Media Policy - June 2023 | Admin Resolution - Social Media Policy - June 2023 | posted |  |  |  |  |
 | Admin. Res. (MWIFA - Oct. 2025) - As Approved 10-28-2025 | Admin. Res. (MWIFA - Oct. 2025) - As Approved 10-28-2025 | enacted |  |  |  |  |
 | Admin. Res. (Use of General Fund Reserves - if Needed) As Approved 11-25-2025 | Admin. Res. (Use of General Fund Reserves - if Needed) As Approved 11-25-2025 | enacted |  |  |  |  |
 | Admin. Res. - Establishing Office of Community Partnerships - As Approved 3-10-2026 | Admin. Res. - Establishing Office of Community Partnerships - As Approved 3-10-2026 | enacted |  |  |  |  |

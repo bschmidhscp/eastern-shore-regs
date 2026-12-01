@@ -6,8 +6,8 @@ article: "Article II. Terminology"
 section: "article-ii-terminology"
 title: "Article II. Terminology"
 url: "https://ecode360.com/11473951"
-retrieved: "2026-10-27"
-current_through: "04-07-2026"
+retrieved: "2026-12-01"
+current_through: "10-06-2026"
 ---
 
 # Article II. Terminology

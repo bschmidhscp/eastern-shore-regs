@@ -6,7 +6,7 @@ article: "Article I. Director of Finance"
 section: "article-i-director-of-finance"
 title: "Article I. Director of Finance"
 url: "https://ecode360.com/28564987"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

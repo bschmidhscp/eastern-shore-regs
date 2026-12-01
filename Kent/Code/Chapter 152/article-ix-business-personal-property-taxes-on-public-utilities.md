@@ -6,8 +6,8 @@ article: "Article IX. Business Personal Property Taxes on Public Utilities"
 section: "article-ix-business-personal-property-taxes-on-public-utilities"
 title: "Article IX. Business Personal Property Taxes on Public Utilities"
 url: "https://ecode360.com/33144909"
-retrieved: "2026-10-27"
-current_through: "04-07-2026"
+retrieved: "2026-12-01"
+current_through: "10-06-2026"
 ---
 
 # Article IX. Business Personal Property Taxes on Public Utilities

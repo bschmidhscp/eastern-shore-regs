@@ -6,7 +6,7 @@ article: "Article II. Emergency and Disaster Planning"
 section: "article-ii-emergency-and-disaster-planning"
 title: "Article II. Emergency and Disaster Planning"
 url: "https://ecode360.com/10167385"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

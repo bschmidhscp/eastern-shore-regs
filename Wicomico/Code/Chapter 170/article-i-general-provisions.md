@@ -6,7 +6,7 @@ article: "Article I. General Provisions"
 section: "article-i-general-provisions"
 title: "Article I. General Provisions"
 url: "https://ecode360.com/10171374"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

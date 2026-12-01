@@ -6,7 +6,7 @@ article: "Article VI. School Zones and Speed-Monitoring Systems"
 section: "article-vi-school-zones-and-speed-monitoring-systems"
 title: "Article VI. School Zones and Speed-Monitoring Systems"
 url: "https://ecode360.com/16009089"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

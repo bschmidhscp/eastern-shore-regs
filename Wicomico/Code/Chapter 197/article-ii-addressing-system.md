@@ -6,7 +6,7 @@ article: "Article II. Addressing System"
 section: "article-ii-addressing-system"
 title: "Article II. Addressing System"
 url: "https://ecode360.com/10172123"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

@@ -6,7 +6,7 @@ article: "Article III. Balloons"
 section: "article-iii-balloons"
 title: "Article III. Balloons"
 url: "https://ecode360.com/39765567"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 

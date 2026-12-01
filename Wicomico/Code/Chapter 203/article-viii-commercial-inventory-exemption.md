@@ -6,7 +6,7 @@ article: "Article VIII. Commercial Inventory Exemption"
 section: "article-viii-commercial-inventory-exemption"
 title: "Article VIII. Commercial Inventory Exemption"
 url: "https://ecode360.com/10172731"
-retrieved: "2026-11-01"
+retrieved: "2026-12-01"
 current_through: "unknown"
 ---
 
